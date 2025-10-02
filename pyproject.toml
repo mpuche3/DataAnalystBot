@@ -1,0 +1,16 @@
+[project]
+name = "docs-rag-mcp"
+version = "0.1.0"
+description = "Incremental folder RAG MCP server (no fastMCP)"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp[cli]>=1.2.0",             # official MCP Python SDK
+  "chromadb>=0.5.4",             # persistent local vectordb
+  "sentence-transformers>=3.0.1",# local embeddings (all-MiniLM-L6-v2)
+  "pypdf>=4.2.0",                # pdf text extraction
+  "python-pptx>=0.6.23",         # pptx text extraction
+  "docx2txt>=0.8",               # docx text extraction
+  "filelock>=3.13.1"             # index manifest locking
+]
+
+[tool.uv]  # if you use uv
